@@ -7,7 +7,7 @@ pub mod state;
 
 use instructions::*;
 
-declare_id!("9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu");
+declare_id!("8ULBLj5eHpYVt7QJ8oXxTMtikJpTto1tVRmfQFcpeV5k");
 
 #[program]
 pub mod cohortchain {

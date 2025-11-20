@@ -8,7 +8,15 @@ import { resolve } from 'node:path'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
-    nodePolyfills({}),
+    nodePolyfills({
+      include: ['buffer', 'process'],
+      protocolImports: true,
+      globals: {
+        Buffer: true,
+        global: true,
+        process: true,
+      },
+    }),
     react(),
     tailwindcss(),
     viteTsconfigPaths({
@@ -16,6 +24,15 @@ export default defineConfig({
       root: resolve(__dirname),
     }),
   ],
+  build: {
+    rollupOptions: {
+      external: [
+        'vite-plugin-node-polyfills/shims/global',
+        'vite-plugin-node-polyfills/shims/buffer',
+        'vite-plugin-node-polyfills/shims/process',
+      ],
+    },
+  },
   test: {
     globals: true,
   },

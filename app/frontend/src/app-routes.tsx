@@ -3,7 +3,7 @@ import { lazy } from 'react'
 
 const AccountDetailFeature = lazy(() => import('@/features/account/account-feature-detail.tsx'))
 const AccountIndexFeature = lazy(() => import('@/features/account/account-feature-index.tsx'))
-const AppFrontendFeature = lazy(() => import('@/features/app/frontend/app/frontend-feature'))
+const CohortchainFeature = lazy(() => import('@/features/cohortchain/cohortchain-feature'))
 const DashboardFeature = lazy(() => import('@/features/dashboard/dashboard-feature'))
 
 export function AppRoutes() {
@@ -17,8 +17,8 @@ export function AppRoutes() {
       ],
     },
     {
-      path: 'app/frontend',
-      element: <AppFrontendFeature />,
+      path: 'cohortchain',
+      element: <CohortchainFeature />,
     },
   ])
 }

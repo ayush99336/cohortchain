@@ -20,11 +20,14 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
     "baseUrl": ".",
     "paths": {
       "@project/anchor": ["anchor/src"],
       "@/*": ["./src/*"]
     }
   },
-  "include": ["anchor", "src"]
+  "include": ["anchor", "src"],
+  "exclude": ["anchor/src/client/js/generated", "src/features/counter"]
 }

@@ -8,11 +8,14 @@ skip-lint = false
 [programs.localnet]
 cohortchain = "9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu"
 
+[programs.devnet]
+cohortchain = "Eo2cqxwrNwa8M2K2qWtB7fVcrBrGMZjH9aDoBh4onUvi"
+
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]

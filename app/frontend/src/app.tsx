@@ -6,7 +6,7 @@ const links: { label: string; path: string }[] = [
   //
   { label: 'Home', path: '/' },
   { label: 'Account', path: '/account' },
-  { label: 'AppFrontend Program', path: '/app/frontend' },
+  { label: 'Cohortchain', path: '/cohortchain' },
 ]
 
 export function App() {
