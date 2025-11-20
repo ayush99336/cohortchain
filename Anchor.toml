@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-cohortchain = "DQajMDynfLy7XbHtDmT453hkjcdWV4psTZSNEpGbFbff"
+cohortchain = "9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu"
 
 [registry]
 url = "https://api.apr.dev"

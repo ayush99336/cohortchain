@@ -1,16 +1,39 @@
 use anchor_lang::prelude::*;
 
-declare_id!("DQajMDynfLy7XbHtDmT453hkjcdWV4psTZSNEpGbFbff");
+pub mod errors;
+pub mod events;
+pub mod instructions;
+pub mod state;
+
+use instructions::*;
+
+declare_id!("9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu");
 
 #[program]
 pub mod cohortchain {
     use super::*;
 
-    pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
-        msg!("Greetings from: {:?}", ctx.program_id);
-        Ok(())
+    pub fn create_class(
+        ctx: Context<CreateClass>,
+        class_name: String,
+        certificate_metadata_uri: String,
+    ) -> Result<()> {
+        create_class::handler(ctx, class_name, certificate_metadata_uri)
+    }
+
+    pub fn register_builder(ctx: Context<RegisterBuilder>) -> Result<()> {
+        register_builder::handler(ctx)
+    }
+
+    pub fn approve_builder(ctx: Context<UpdateBuilderStatus>) -> Result<()> {
+        approve_builder::handler(ctx)
+    }
+
+    pub fn mark_completed(ctx: Context<UpdateBuilderStatus>) -> Result<()> {
+        mark_completed::handler(ctx)
+    }
+
+    pub fn mint_certificate(ctx: Context<MintCertificate>) -> Result<()> {
+        mint_certificate::handler(ctx)
     }
 }
-
-#[derive(Accounts)]
-pub struct Initialize {}

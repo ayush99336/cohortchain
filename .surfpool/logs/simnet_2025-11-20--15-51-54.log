@@ -1,0 +1,33 @@
+[2025-11-20--15-51-54 INFO actix_server::builder] starting 5 workers
+[2025-11-20--15-51-54 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-11-20--15-51-54 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-11-20--15-51-55 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-11-20--15-51-58 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-11-20--15-51-58 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-11-20--15-51-58 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 57Hf3bf8nX5v9niPaASNFYJNqwGeC3QPkvHMnXFpB8Nu
+[2025-11-20--15-51-58 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [107, 143, 186, 149, 91, 141, 255, 186, 255, 210, 134, 109, 63, 188, 205, 110, 37, 163, 224, 218, 252, 109, 78, 209, 5, 77, 115, 121, 4, 206, 135, 56, 61, 11, 16, 196, 95, 186, 204, 34, 169, 46, 36, 106, 116, 126, 125, 216, 229, 226, 181, 8, 192, 83, 240, 91, 210, 76, 172, 193, 39, 153, 239, 50]
+[2025-11-20--15-51-59 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-11-20--15-51-59 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey DeCYmKyjqKsW7vJGcQybHa7fmXuyPaQ4exVX6WU5amPJ
+[2025-11-20--15-51-59 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-11-20--15-52-02 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-11-20--15-52-02 INFO txtx::svm::deploy_program] Program Created - Program 9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu has been deployed
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Subgraph BuilderRegistered for program 9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu has been deployed
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Your subgraph can be reached at "http://127.0.0.1:18488/subgraphs"
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Subgraph CertificateMinted for program 9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu has been deployed
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Your subgraph can be reached at "http://127.0.0.1:18488/subgraphs"
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Subgraph BuilderApproved for program 9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu has been deployed
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Your subgraph can be reached at "http://127.0.0.1:18488/subgraphs"
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Subgraph BuilderCompleted for program 9zCoa1tULZXu1WbaMnvNtn7YpfjwWmJufLgHqjQgW8eu has been deployed
+[2025-11-20--15-52-03 INFO txtx::svm::deploy_subgraph] Subgraph Deployed - Your subgraph can be reached at "http://127.0.0.1:18488/subgraphs"
+[2025-11-20--15-53-05 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:33214.
+[2025-11-20--15-53-32 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44554.
+[2025-11-20--15-53-33 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44566.
+[2025-11-20--15-53-35 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:44574.
+[2025-11-20--15-53-37 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60730.
+[2025-11-20--15-53-37 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60740.
+[2025-11-20--15-53-37 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60746.
+[2025-11-20--15-53-38 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60760.
+[2025-11-20--15-53-39 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60762.
+[2025-11-20--15-53-40 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60778.
+[2025-11-20--15-53-41 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60794.

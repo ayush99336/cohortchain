@@ -1,0 +1,36 @@
+
+action "cohortchain_builder_approved" "svm::deploy_subgraph" {
+    program_id = action.deploy_cohortchain.program_id
+    program_idl = action.deploy_cohortchain.program_idl
+    block_height = 0 // action.deploy_cohortchain.block_height
+    event {
+        name = "BuilderApproved"
+    }
+}
+
+action "cohortchain_builder_completed" "svm::deploy_subgraph" {
+    program_id = action.deploy_cohortchain.program_id
+    program_idl = action.deploy_cohortchain.program_idl
+    block_height = 0 // action.deploy_cohortchain.block_height
+    event {
+        name = "BuilderCompleted"
+    }
+}
+
+action "cohortchain_builder_registered" "svm::deploy_subgraph" {
+    program_id = action.deploy_cohortchain.program_id
+    program_idl = action.deploy_cohortchain.program_idl
+    block_height = 0 // action.deploy_cohortchain.block_height
+    event {
+        name = "BuilderRegistered"
+    }
+}
+
+action "cohortchain_certificate_minted" "svm::deploy_subgraph" {
+    program_id = action.deploy_cohortchain.program_id
+    program_idl = action.deploy_cohortchain.program_idl
+    block_height = 0 // action.deploy_cohortchain.block_height
+    event {
+        name = "CertificateMinted"
+    }
+}
